@@ -1,1 +1,1 @@
-Meeting Minutes 1 is added here
+[Meeting_Minutes 1.docx](https://github.com/user-attachments/files/30123297/Meeting_Minutes.1.docx)
