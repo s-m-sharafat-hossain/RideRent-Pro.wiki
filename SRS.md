@@ -27,3 +27,8 @@
 ## Introduction:
 RideRent Pro is a smart vehicle rental and driver management platform designed to connect customers, vehicle owners, professional drivers, and administrators in one coordinated web and mobile system. This chapter defines why the system is being built, who will use this specification, the boundaries of the product, and the major project risks.
 
+# Chapter 3
+## Requirments
+### 3.1 Functional Requirment
+1.
+
