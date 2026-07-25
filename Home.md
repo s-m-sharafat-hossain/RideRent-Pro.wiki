@@ -1,4 +1,5 @@
 # Welcome to the RideRent-Pro wiki!
 ## &quot;Rent Smart. Ride Safe. Drive Easy.&quot;
-<img width="500" height="500" alt="RideRent_Pro_Logo__1_-removebg-preview" src="https://github.com/user-attachments/assets/0aad10d4-56f7-44ad-a2fa-433b93167c9a" />
+<img width="1024" height="583" alt="rrr" src="https://github.com/user-attachments/assets/cc076899-dde8-4200-9a53-5fd3da60735c" />
+
 
