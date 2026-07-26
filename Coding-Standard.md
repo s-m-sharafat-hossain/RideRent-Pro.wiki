@@ -63,6 +63,33 @@ CREATE TABLE rented_rides (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 ```
+## Flutter / Dart Guidelines
+
+- Use `lowerCamelCase` for variables, functions, and constants.
+- Use `UpperCamelCase` for Widgets/Classes and `lower_snake_case.dart` for filenames.
+- Use 2 spaces for indentation and **ALWAYS** use trailing commas after widget parameters.
+
+```dart
+import 'package:flutter/material.dart';
+
+class RentalCard extends StatelessWidget {
+  final String rideTitle;
+  final double fareAmount;
+
+  const RentalCard({
+    super.key,
+    required this.rideTitle,
+    required this.fareAmount,
+  });
+
+  Widget build(BuildContext context) {
+    return ListTile(
+      title: Text(rideTitle),
+      subtitle: Text('\$$fareAmount'),
+    );
+  }
+}
+```
 
 ### Column Description
 
