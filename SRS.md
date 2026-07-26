@@ -31,16 +31,16 @@ RideRent Pro is a smart vehicle rental and driver management platform designed t
 To create a 'RideRent Pro' Web and Mobile Application that provides users the ability to search for available vehicles, rent vehicles with or without verified professional drivers, manage vehicle listings, calculate total trip costs, process secure payments, and allow service management for vehicle owners and administrators.
 
 ### 1.2 Intended Audience
-• Developers
-• Project Testers
-• Marketing Department
+1. Developers
+2. Project Testers
+3. Marketing Department
 
 ### 1.3 Intended Use
-• Developers: Developers can use this SRS to easily understand what the project is about, which part they should focus on more, which part to improve, and find if there is any scope to add new features or functions for any future upgrade.
+1. Developers: Developers can use this SRS to easily understand what the project is about, which part they should focus on more, which part to improve, and find if there is any scope to add new features or functions for any future upgrade.
 
-• Project Testers: Testers can use this SRS to test the software as per requirements. This will make the testing more organized, as from the SRS, testers can easily get the idea of where to look and what error or bug they should be looking for.
+2. Project Testers: Testers can use this SRS to test the software as per requirements. This will make the testing more organized, as from the SRS, testers can easily get the idea of where to look and what error or bug they should be looking for.
 
-• Marketing Department: The marketing department can use this SRS to get an idea about what they are going to promote, what the features of this project are, and how these features will help the clients or users.
+3. Marketing Department: The marketing department can use this SRS to get an idea about what they are going to promote, what the features of this project are, and how these features will help the clients or users.
 
 ### 1.4 Product Scope
 Basically, this web and mobile application is for customers seeking vehicle rentals and owners/drivers offering vehicle services. This is a completely new application built from scratch, which will contain key features to streamline vehicle booking, verification, and payment.
@@ -77,10 +77,10 @@ We are going to build a web and mobile platform that will provide comprehensive 
 ### 2.1 User Classes and Characteristics
 This application helps customers, vehicle owners, drivers, and administrators interact efficiently. The application is user-friendly so anyone can use it for their transportation needs.
 
-• A user can be a customer seeking vehicle rentals.
-• A user can be a vehicle owner listing vehicles and fleets.
-• A user can be a professional driver offering driving services.
-• A user can be an administrator supervising system operations and verifications.
+1. A user can be a customer seeking vehicle rentals.
+2. A user can be a vehicle owner listing vehicles and fleets.
+3. A user can be a professional driver offering driving services.
+4. A user can be an administrator supervising system operations and verifications.
 
 ### 2.2 User Needs
 Customers will be using this application when they need a vehicle for short or long-term travel. If they need online search, vehicle details, driver choices, or secure payments, they will find these services using this software. Vehicle owners and drivers need a system to manage availability, accept trip requests, and track earnings, while administrators need tools to verify user documents and maintain safety.
@@ -88,21 +88,21 @@ Customers will be using this application when they need a vehicle for short or l
 ### 2.3 Operating Environment
 The operating environment for the RideRent Pro service is as follows:
 
-• Operating system: Any OS supporting modern web browsers (Windows, macOS, and Linux) and mobile OS (Android 8.0+ and iOS 13+).
-• Database: MySQL 8.x relational database.
-• Platform: PHP 8.x (MVC architecture) for web backend and Flutter/Dart for mobile applications.
+1. Operating system: Any OS supporting modern web browsers (Windows, macOS, and Linux) and mobile OS (Android 8.0+ and iOS 13+).
+2. Database: MySQL 8.x relational database.
+3. Platform: PHP 8.x (MVC architecture) for web backend and Flutter/Dart for mobile applications.
 
 ### 2.4 Constraints
-• We have to develop the web backend in the PHP language, following MVC architecture.
-• The database must be MySQL 8.x.
-• The mobile application must be developed using the Flutter framework.
-• We have to finish the project within 2 months.
+1. We have to develop the web backend in the PHP language, following MVC architecture.
+2. The database must be MySQL 8.x.
+3. The mobile application must be developed using the Flutter framework.
+4. We have to finish the project within 2 months.
 
 ### 2.5 Assumptions
-• Users can read and write English.
-• Users have devices that support internet service.
-• Users have stable internet connections.
-• Users are familiar with web browsing and mobile apps and can interact with software interfaces.
+1. Users can read and write English.
+2. Users have devices that support internet service.
+3. Users have stable internet connections.
+4. Users are familiar with web browsing and mobile apps and can interact with software interfaces.
 
 
 # Chapter 3
