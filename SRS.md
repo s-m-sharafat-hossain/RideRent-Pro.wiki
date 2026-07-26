@@ -265,7 +265,7 @@ Confirmation
 * Vehicle Owner generates reports itemizing gross rental revenue, platform fee deductions, refunds, and net earnings for owned vehicles.
 * Reports can be exported in PDF or CSV formats matching selected date filters.
 
-## 3.2 Non Functional Requirements 
+### 3.2 Non Functional Requirements 
 Performance Requirements: 
 * The system must not accumulate high numbers of users without any fault. 
 * Response to any kind of interaction (e.g. searching vehicles, loading dashboard) must take no longer than 3 seconds to appear on the screen. 
