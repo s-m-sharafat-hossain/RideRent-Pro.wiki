@@ -25,29 +25,84 @@
 
 # Chapter 1
 ## Introduction:
-RideRent Pro is a smart vehicle rental and driver management platform designed to connect customers, vehicle owners, professional drivers, and administrators in one coordinated web and mobile system. This chapter defines why the system is being built, who will use this specification, the boundaries of the product, and the major project risks.
+RideRent Pro is a smart vehicle rental and driver management platform designed to connect customers, vehicle owners, professional drivers, and administrators in one coordinated system. It simplifies the end-to-end process of finding, booking, and managing vehicle rentals with optional professional drivers.
 
 ### 1.1 Purpose
+To create a 'RideRent Pro' Web and Mobile Application that provides users the ability to search for available vehicles, rent vehicles with or without verified professional drivers, manage vehicle listings, calculate total trip costs, process secure payments, and allow service management for vehicle owners and administrators.
 
 ### 1.2 Intended Audience
+• Developers
+• Project Testers
+• Marketing Department
 
 ### 1.3 Intended Use
+• Developers: Developers can use this SRS to easily understand what the project is about, which part they should focus on more, which part to improve, and find if there is any scope to add new features or functions for any future upgrade.
+
+• Project Testers: Testers can use this SRS to test the software as per requirements. This will make the testing more organized, as from the SRS, testers can easily get the idea of where to look and what error or bug they should be looking for.
+
+• Marketing Department: The marketing department can use this SRS to get an idea about what they are going to promote, what the features of this project are, and how these features will help the clients or users.
 
 ### 1.4 Product Scope
+Basically, this web and mobile application is for customers seeking vehicle rentals and owners/drivers offering vehicle services. This is a completely new application built from scratch, which will contain key features to streamline vehicle booking, verification, and payment.
+
+Benefits of this application:
+1. The user can search and rent vehicles with or without a professional driver.
+2. The user can compare rental options, daily rates, and vehicle specifications.
+3. The user can get instant cost estimations based on duration and an optional driver add-on.
+4. The user can complete secure online payments via card or MFS.
+5. Vehicle owners can list vehicles, manage calendar availability, and track earnings.
+6. Drivers can manage online availability, view assigned trips, and update trip status.
+7. The user can submit ratings and written reviews after completing a trip.
+8. The user can download PDF invoices and digital receipts.
+
+The objective of our application is to:
+1. Provide a transparent, reliable digital platform for vehicle rental operations.
+2. Provide verified vehicle listings and certified driver choices for safety.
+
+Goals:
+1. Our goal is to ensure seamless transportation access for all users without hassle.
+2. We are providing online booking so users can reserve vehicles instantly.
+3. Users can access driver ratings and verified document histories to ensure trip safety.
 
 ### 1.5 Risk Definition
+1. Unstable network connection interrupts search, booking, payment, or live trip updates.
+2. Too many server requests are causing server traffic and unhandled concurrency issues.
+3. Exposure of personal user data, NID, driving license, or payment transaction tokens.
+4. Overlapping booking requests are causing double-booking of a single vehicle or driver.
 
 # Chapter 2
 ## Overall Description
+We are going to build a web and mobile platform that will provide comprehensive rental and transport services. It will be a common platform for service seekers (customers) and service providers (vehicle owners and professional drivers), overseen by platform administrators. This is a completely new product, and we are going to build it from scratch.
+
 ### 2.1 User Classes and Characteristics
+This application helps customers, vehicle owners, drivers, and administrators interact efficiently. The application is user-friendly so anyone can use it for their transportation needs.
+
+• A user can be a customer seeking vehicle rentals.
+• A user can be a vehicle owner listing vehicles and fleets.
+• A user can be a professional driver offering driving services.
+• A user can be an administrator supervising system operations and verifications.
 
 ### 2.2 User Needs
+Customers will be using this application when they need a vehicle for short or long-term travel. If they need online search, vehicle details, driver choices, or secure payments, they will find these services using this software. Vehicle owners and drivers need a system to manage availability, accept trip requests, and track earnings, while administrators need tools to verify user documents and maintain safety.
 
 ### 2.3 Operating Environment
+The operating environment for the RideRent Pro service is as follows:
+
+• Operating system: Any OS supporting modern web browsers (Windows, macOS, and Linux) and mobile OS (Android 8.0+ and iOS 13+).
+• Database: MySQL 8.x relational database.
+• Platform: PHP 8.x (MVC architecture) for web backend and Flutter/Dart for mobile applications.
 
 ### 2.4 Constraints
+• We have to develop the web backend in the PHP language, following MVC architecture.
+• The database must be MySQL 8.x.
+• The mobile application must be developed using the Flutter framework.
+• We have to finish the project within 2 months.
 
 ### 2.5 Assumptions
+• Users can read and write English.
+• Users have devices that support internet service.
+• Users have stable internet connections.
+• Users are familiar with web browsing and mobile apps and can interact with software interfaces.
 
 
 # Chapter 3
