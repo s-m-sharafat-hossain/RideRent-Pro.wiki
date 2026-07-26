@@ -7,8 +7,8 @@ Attendees:
 4. Hossen Ridoy (AHR), 
 5. M. M. Nafis Ridwan (NR)
 
-Start Time: 10:00 PM
-End Time: 10:40 PM
+* Start Time: 10:00 PM
+* End Time: 10:40 PM
 
 ## Decisions
 * The project will use PHP for backend development
