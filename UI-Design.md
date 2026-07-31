@@ -1,4 +1,8 @@
-# Admin Module — Architecture & UI Design
+# Architectural pattern
+<img width="800" height="862" alt="rrr" src="https://github.com/user-attachments/assets/f30e59bc-3162-442a-8e12-9c57f60cd29c" />
+
+
+# Admin Dashboard UI
 ## Admin Dashboard & Driver Verification
 <img width="360" height="770" alt="Screenshot 2026-07-31 174649" src="https://github.com/user-attachments/assets/48e173dd-a493-4f67-89db-a4b96159dc1b" />
 <img width="365" height="776" alt="Screenshot 2026-07-31 175332" src="https://github.com/user-attachments/assets/11f27a17-60c4-43d4-9c74-bc07e32d9d07" />
@@ -21,4 +25,4 @@
 <img width="370" height="781" alt="Screenshot 2026-07-31 175444" src="https://github.com/user-attachments/assets/0b690d3a-f3ef-4aa7-9c9d-c666469d8532" />
 
 
-# Driver Module — Architecture & UI Design
+# Driver Dashboard UI
