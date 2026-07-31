@@ -21,4 +21,4 @@
 <img width="370" height="781" alt="Screenshot 2026-07-31 175444" src="https://github.com/user-attachments/assets/0b690d3a-f3ef-4aa7-9c9d-c666469d8532" />
 
 
-
+# Driver Module — Architecture & UI Design
