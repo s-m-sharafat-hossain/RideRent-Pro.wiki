@@ -4,25 +4,25 @@
 
 # Admin Dashboard UI
 ## Admin Dashboard & Driver Verification
-<img width="360" height="770" alt="Screenshot 2026-07-31 174649" src="https://github.com/user-attachments/assets/48e173dd-a493-4f67-89db-a4b96159dc1b" />
-<img width="365" height="776" alt="Screenshot 2026-07-31 175332" src="https://github.com/user-attachments/assets/11f27a17-60c4-43d4-9c74-bc07e32d9d07" />
+<img width="400" height="770" alt="Screenshot 2026-07-31 174649" src="https://github.com/user-attachments/assets/48e173dd-a493-4f67-89db-a4b96159dc1b" />
+<img width="400" height="776" alt="Screenshot 2026-07-31 175332" src="https://github.com/user-attachments/assets/11f27a17-60c4-43d4-9c74-bc07e32d9d07" />
 
 ## Vehicle Approval & Trip Monitoring
-<img width="360" height="771" alt="Screenshot 2026-07-31 174854" src="https://github.com/user-attachments/assets/cebe1d47-faf7-40d4-b084-efd02618e83f" />
-<img width="371" height="780" alt="Screenshot 2026-07-31 175428" src="https://github.com/user-attachments/assets/8ddd7b4c-cc1d-4f91-9e69-569ebd19dffe" />
+<img width="400" height="771" alt="Screenshot 2026-07-31 174854" src="https://github.com/user-attachments/assets/cebe1d47-faf7-40d4-b084-efd02618e83f" />
+<img width="400" height="780" alt="Screenshot 2026-07-31 175428" src="https://github.com/user-attachments/assets/8ddd7b4c-cc1d-4f91-9e69-569ebd19dffe" />
 
 
 ## Booking Management & Driver Directory
-<img width="368" height="775" alt="Screenshot 2026-07-31 183429" src="https://github.com/user-attachments/assets/0df05a00-ff1f-4d3f-b82c-35ea823aaab9" />
-<img width="364" height="775" alt="Screenshot 2026-07-31 175306" src="https://github.com/user-attachments/assets/69631848-295a-42b3-9a19-e50c648d7154" />
+<img width="400" height="775" alt="Screenshot 2026-07-31 183429" src="https://github.com/user-attachments/assets/0df05a00-ff1f-4d3f-b82c-35ea823aaab9" />
+<img width="400" height="775" alt="Screenshot 2026-07-31 175306" src="https://github.com/user-attachments/assets/69631848-295a-42b3-9a19-e50c648d7154" />
 
 ## Payment & Transactions  Report & Analysis
-<img width="365" height="777" alt="Screenshot 2026-07-31 175346" src="https://github.com/user-attachments/assets/17691391-54c7-40ce-abc6-c30127a46cb7" />
-<img width="364" height="786" alt="Screenshot 2026-07-31 175409" src="https://github.com/user-attachments/assets/ea1a4b60-9f75-4d4a-a092-fff0935e4f30" />
+<img width="400" height="777" alt="Screenshot 2026-07-31 175346" src="https://github.com/user-attachments/assets/17691391-54c7-40ce-abc6-c30127a46cb7" />
+<img width="400" height="786" alt="Screenshot 2026-07-31 175409" src="https://github.com/user-attachments/assets/ea1a4b60-9f75-4d4a-a092-fff0935e4f30" />
 
 ## Complaint Center & System Settings
-<img width="361" height="777" alt="Screenshot 2026-07-31 174917" src="https://github.com/user-attachments/assets/eac105cc-e2dc-48d3-9db2-efa11d3d7433" />
-<img width="370" height="781" alt="Screenshot 2026-07-31 175444" src="https://github.com/user-attachments/assets/0b690d3a-f3ef-4aa7-9c9d-c666469d8532" />
+<img width="400" height="777" alt="Screenshot 2026-07-31 174917" src="https://github.com/user-attachments/assets/eac105cc-e2dc-48d3-9db2-efa11d3d7433" />
+<img width="400" height="781" alt="Screenshot 2026-07-31 175444" src="https://github.com/user-attachments/assets/0b690d3a-f3ef-4aa7-9c9d-c666469d8532" />
 
 
 # Driver Dashboard UI
