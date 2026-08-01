@@ -75,27 +75,46 @@
 
 ## Owner Dashboard & Edit Vehicle
 
-<img width="400" height="1051" alt="Owner Dashboard" src="assets/owner-dashboard.png" />
-<img width="400" height="1053" alt="Edit Vehicle" src="assets/edit-vehicle.png" />
+<table>
+  <tr>
+    <td><img width="400" alt="Owner Dashboard" src="./assets/owner-dashboard.png" /></td>
+    <td><img width="400" alt="Edit Vehicle" src="./assets/edit-vehicle.png" /></td>
+  </tr>
+</table>
 
 ## Add Vehicle & Vehicle List
 
-<img width="400" height="1051" alt="Add Vehicle" src="assets/add-vehicle.png" />
-<img width="400" height="1053" alt="Vehicle List" src="assets/vehicle-list.png" />
+<table>
+  <tr>
+    <td><img width="400" alt="Add Vehicle" src="./assets/add-vehicle.png" /></td>
+    <td><img width="400" alt="Vehicle List" src="./assets/vehicle-list.png" /></td>
+  </tr>
+</table>
 
 ## Upload Vehicle Documents & Availability Calendar
 
-<img width="400" height="1051" alt="Upload Vehicle Documents" src="assets/upload-vehicle-documents.png" />
-<img width="400" height="1053" alt="Availability Calendar" src="assets/availability-calendar.png" />
+<table>
+  <tr>
+    <td><img width="400" alt="Upload Vehicle Documents" src="./assets/upload-vehicle-documents.png" /></td>
+    <td><img width="400" alt="Availability Calendar" src="./assets/availability-calendar.png" /></td>
+  </tr>
+</table>
 
 ## Booking Requests & Earnings Dashboard
 
-<img width="400" height="1051" alt="Booking Requests" src="assets/booking-requests.png" />
-<img width="400" height="1053" alt="Earnings Dashboard" src="assets/earnings-dashboard.png" />
+<table>
+  <tr>
+    <td><img width="400" alt="Booking Requests" src="./assets/booking-requests.png" /></td>
+    <td><img width="400" alt="Earnings Dashboard" src="./assets/earnings-dashboard.png" /></td>
+  </tr>
+</table>
 
 ## Owner Profile & Notifications
 
-<img width="400" height="1051" alt="Owner Profile" src="assets/owner-profile.png" />
-<img width="400" height="1053" alt="Notifications" src="assets/notifications.png" />
-
+<table>
+  <tr>
+    <td><img width="400" alt="Owner Profile" src="./assets/owner-profile.png" /></td>
+    <td><img width="400" alt="Notifications" src="./assets/notifications.png" /></td>
+  </tr>
+</table>
 
