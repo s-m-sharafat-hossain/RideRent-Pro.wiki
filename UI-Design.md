@@ -26,3 +26,12 @@
 
 
 # Driver Dashboard UI
+##Driver dashboard
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/48dd9990-2cf4-4fc6-92bf-ce3664971cc0" />
+
+
+##Driver Profile
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/12f7eead-c047-406b-91e6-bad7f55b6c86" />
+
+##Upload NID
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/8427e001-8358-4905-8098-69b8a534811c" />
