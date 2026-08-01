@@ -26,12 +26,51 @@
 
 
 # Driver Dashboard UI
-##Driver dashboard
+## Driver dashboard
 <img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/48dd9990-2cf4-4fc6-92bf-ce3664971cc0" />
 
 
-##Driver Profile
+## Driver Profile
 <img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/12f7eead-c047-406b-91e6-bad7f55b6c86" />
 
-##Upload NID
+
+## Upload NID
 <img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/8427e001-8358-4905-8098-69b8a534811c" />
+
+
+## Upload Driving Licence
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/8a4d6081-ce5d-4192-91aa-d95c91b3c2e5" />
+
+
+
+## Verification Status
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/a2125b96-2d3a-4cd0-bbb2-461c1f2bc7f1" />
+
+
+
+## Online/Offline Status
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/c33b26db-e7b5-4504-8d51-5a36baa9546a" />
+
+
+
+## Assigned Trips
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/2f71c9a0-2c6b-4309-87e6-458947b1e2f5" />
+
+
+
+## Trip Details
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/4af8d820-d164-4826-b219-8cff446c8852" />
+
+
+
+## Trip Status (Start/Complete)
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/dabb0a5e-33ba-480f-b371-97743e754365" />
+
+
+## Earnings Summary
+<img width="263" height="513" alt="image" src="https://github.com/user-attachments/assets/b3e073b3-0d2b-40fd-8ba8-f29b8f062e94" />
+
+
+
+
+
