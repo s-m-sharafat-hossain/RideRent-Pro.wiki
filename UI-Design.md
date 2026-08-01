@@ -77,10 +77,12 @@
 
 <table>
   <tr>
-    <td><img width="450" height="850" alt="owner-dashboard" src="https://github.com/user-attachments/assets/11ab664c-15be-470e-bd3b-1b7cc9c65ecc" /></td>
     <td>
-<img width="450" height="850" alt="edit-vehicle" src="https://github.com/user-attachments/assets/84b17308-da68-4157-8e24-f67a8bc10fbd" />
-</td>
+      <img width="450" height="850" alt="owner-dashboard" src="https://github.com/user-attachments/assets/11ab664c-15be-470e-bd3b-1b7cc9c65ecc" />
+    </td>
+    <td>
+      <img width="450" height="850" alt="edit-vehicle" src="https://github.com/user-attachments/assets/84b17308-da68-4157-8e24-f67a8bc10fbd" />
+    </td>
   </tr>
 </table>
 
@@ -89,11 +91,11 @@
 <table>
   <tr>
     <td>
-<img width="450" height="850" alt="add-vehicle" src="https://github.com/user-attachments/assets/4485ea7c-9771-4d9e-b474-be476cabb68a" />
-</td>
+     <img width="450" height="850" alt="add-vehicle" src="https://github.com/user-attachments/assets/4485ea7c-9771-4d9e-b474-be476cabb68a" />
+    </td>
     <td>
-<img width="450" height="850" alt="vehicle-list" src="https://github.com/user-attachments/assets/2cdd8302-3cac-448b-afe4-ddd0e6ea9329" />
-</td>
+     <img width="450" height="850" alt="vehicle-list" src="https://github.com/user-attachments/assets/2cdd8302-3cac-448b-afe4-ddd0e6ea9329" />
+    </td>
   </tr>
 </table>
 
@@ -102,11 +104,11 @@
 <table>
   <tr>
     <td>
-<img width="450" height="850" alt="upload-vehicle-documents" src="https://github.com/user-attachments/assets/c48a2831-ff0d-4c7a-88e4-283a46746d11" />
-</td>
-    <td>
-<img width="450" height="850" alt="availability-calendar" src="https://github.com/user-attachments/assets/bd07b8a5-bbb9-4034-b722-0b3d88859d4d" />
-</td>
+     <img width="450" height="850" alt="upload-vehicle-documents" src="https://github.com/user-attachments/assets/c48a2831-ff0d-4c7a-88e4-283a46746d11" />
+   </td>
+   <td>
+    <img width="450" height="850" alt="availability-calendar" src="https://github.com/user-attachments/assets/bd07b8a5-bbb9-4034-b722-0b3d88859d4d" />
+   </td>
   </tr>
 </table>
 
@@ -115,11 +117,11 @@
 <table>
   <tr>
     <td>
-<img width="450" height="850" alt="booking-requests" src="https://github.com/user-attachments/assets/0135ba90-e154-41c7-97e0-6ad47b3536d1" />
-</td>
+     <img width="450" height="850" alt="booking-requests" src="https://github.com/user-attachments/assets/0135ba90-e154-41c7-97e0-6ad47b3536d1" />
+    </td>
     <td>
-<img width="450" height="850" alt="earnings-dashboard" src="https://github.com/user-attachments/assets/34adca44-62d1-49d5-861c-6dd92d157afe" />
-</td>
+     <img width="450" height="850" alt="earnings-dashboard" src="https://github.com/user-attachments/assets/34adca44-62d1-49d5-861c-6dd92d157afe" />
+    </td>
   </tr>
 </table>
 
@@ -128,11 +130,11 @@
 <table>
   <tr>
     <td>
-<img width="450" height="850" alt="owner-profile" src="https://github.com/user-attachments/assets/87b9ce45-a12f-41a6-b31b-ed5495826fcb" />
-</td>
+     <img width="450" height="850" alt="owner-profile" src="https://github.com/user-attachments/assets/87b9ce45-a12f-41a6-b31b-ed5495826fcb" />
+    </td>
     <td>
-<img width="450" height="850" alt="notifications" src="https://github.com/user-attachments/assets/624a7935-e7fd-49b7-bfb7-52279b094647" />
-</td>
+     <img width="450" height="850" alt="notifications" src="https://github.com/user-attachments/assets/624a7935-e7fd-49b7-bfb7-52279b094647" />
+    </td>
   </tr>
 </table>
 
