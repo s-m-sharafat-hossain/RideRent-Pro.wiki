@@ -1,6 +1,19 @@
 # Architectural pattern
 <img width="800" height="862" alt="rrr" src="https://github.com/user-attachments/assets/f30e59bc-3162-442a-8e12-9c57f60cd29c" />
 
+# Authentication & User Management UI
+## Welcome Page & Login Page
+<img width="400" height="770" alt="Screenshot 2026-08-02 133550" src="https://github.com/user-attachments/assets/35f4f087-eb6c-4c53-98bf-29e60370ec47" />
+<img width="400" height="770" alt="Screenshot 2026-08-02 133702" src="https://github.com/user-attachments/assets/5a05b635-8079-4f71-af83-43e725be1fcc" />
+
+## Register Page & Forgot Password
+<img width="400" height="770" alt="Screenshot 2026-08-02 133614" src="https://github.com/user-attachments/assets/996c781a-2677-4af0-8d45-833521eb6715" />
+<img width="400" height="770" alt="Screenshot 2026-08-02 143616" src="https://github.com/user-attachments/assets/98e29dbf-d471-4e28-b7e6-3d6df0cb5b3f" />
+
+## User Profile & Role Selection
+<img width="364" height="721" alt="Screenshot 2026-08-02 133724" src="https://github.com/user-attachments/assets/bcf7cc7e-c0a0-4f12-8fe2-5aee9dfd4518" />
+<img width="361" height="718" alt="Screenshot 2026-08-02 133734" src="https://github.com/user-attachments/assets/28eba55b-15ae-4457-abdd-8abc0aa645c4" />
+
 
 # Admin Dashboard UI
 ## Admin Dashboard & Driver Verification
