@@ -108,7 +108,7 @@
   </tr>
 </table>
 
-#Customer Module — Architecture & UI Design
+
 ## Booking Requests & Earnings Dashboard
 
 <table>
@@ -136,7 +136,7 @@
 </table>
 
 
-# Customer Module — Architecture & UI Design
+# **Customer Module — Architecture & UI Design**
 
 ## Search Vehicles & Vehicle Details
 <img width="762" height="716" alt="Screenshot (214)" src="https://github.com/user-attachments/assets/9978b6af-2ea9-4b01-8fc1-a2adc3d63a3b" />
