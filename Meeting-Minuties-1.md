@@ -3,8 +3,8 @@ Date / Location: 16-07-2026, Discord
 Attendees: 
 1. S M Sharafat Hossain (SH), 
 2. Ornima Hafizur (OH), 
-3. Md.Munam Rahman (MR), Ali
-4. Hossen Ridoy (AHR), 
+3. Md.Munam Rahman (MR)
+4. Ali Hossen Ridoy (AHR), 
 5. M. M. Nafis Ridwan (NR)
 
 * Start Time: 10:00 PM
