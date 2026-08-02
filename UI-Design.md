@@ -11,8 +11,8 @@
 <img width="400" height="770" alt="Screenshot 2026-08-02 143616" src="https://github.com/user-attachments/assets/98e29dbf-d471-4e28-b7e6-3d6df0cb5b3f" />
 
 ## User Profile & Role Selection
-<img width="364" height="721" alt="Screenshot 2026-08-02 133724" src="https://github.com/user-attachments/assets/bcf7cc7e-c0a0-4f12-8fe2-5aee9dfd4518" />
-<img width="361" height="718" alt="Screenshot 2026-08-02 133734" src="https://github.com/user-attachments/assets/28eba55b-15ae-4457-abdd-8abc0aa645c4" />
+<img width="400" height="770" alt="Screenshot 2026-08-02 133724" src="https://github.com/user-attachments/assets/bcf7cc7e-c0a0-4f12-8fe2-5aee9dfd4518" />
+<img width="400" height="770" alt="Screenshot 2026-08-02 133734" src="https://github.com/user-attachments/assets/28eba55b-15ae-4457-abdd-8abc0aa645c4" />
 
 
 # Admin Dashboard UI
