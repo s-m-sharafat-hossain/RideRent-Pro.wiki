@@ -320,20 +320,20 @@ Confirmation
 * Reports can be exported in PDF or CSV formats matching selected date filters.
 
 ## 3.2 Non-Functional Requirements 
-Performance Requirements: 
+### Performance Requirements: 
 * The system must not accumulate high numbers of users without any fault. 
 * Response to any kind of interaction (e.g. searching vehicles, loading dashboard) must take no longer than 3 seconds to appear on the screen. 
 
-Security Requirements: 
+### Security Requirements: 
 * System will use secure database with encrypted passwords (bcrypt / Argon2). 
 * Normal users can just read or write information appropriate to their role, but cannot edit or modify system administrative records. 
 * All communications between client and server must use HTTPS protocol. 
 * Uploaded documents (NID, driving license) must be securely stored with restricted access. 
 
-Error Handling:
+### Error Handling:
 * OS and server components must handle expected or non-expected errors in ways that prevent loss of information and long downtime period. 
 
-Safety Requirements: 
+### Safety Requirements: 
 * System use must not cause any harm to human users. 
 * Unverified drivers and unapproved vehicles must never be presented as available for customer booking. 
 
