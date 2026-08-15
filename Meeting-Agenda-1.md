@@ -6,9 +6,9 @@
 * Everyone should be able to use Git, GitHub wikis, and Trello.
 
 ## Decisions Needed
-* programming language A practical guide for Python, PHP,
+* programming language: A practical guide for Python, PHP,
 Dart, Flutter, JavaScript, TypeScript, Java, C/C++, C#, Go, and
-Rust etc.
+Rust, etc.
 * frameworks: Bootstrap 5, Flutter, MVC (architectural)
 framework/pattern)
 
