@@ -11,5 +11,7 @@ Attendees:
 * End Time: 10:40 PM
 
 ## Decisions
-* The project will use PHP for backend development
+* The project will use PHP for backend development.
 * Flutter is selected as a framework.
+
+## Actions
