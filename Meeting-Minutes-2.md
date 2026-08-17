@@ -12,10 +12,12 @@ Run the whole project individually.
 Update documentation on the wiki and complete the Trello board.
 Everyone's working parts have been allocated on the Trello board. Everybody should check the Trello board and start work.
 ## Action Tracker
-Action	Allocated Members for Action	Deadline
-Coding Standards	PHP (SH, OH), MySQL (AHR, NR), Dart (MR), Review (SH, OH, AHR, NR, MR)	19 August 2026
-Documentation Tool	Install documentation tool (OH, NR), Source code comments (SH), HTML documentation (AHR, MR), Review (All)	19 August 2026
-UI Design	Authentication and User Management UI (OH), Customer UI (AHR), Vehicle (MR), Driver (NR), Admin (SH), Review (All)	19 August 2026
-Unit Testing	All	19 August 2026
-Meeting Agenda	SH, AHR, OH	14 August 2026
-Minutes	NR	14 August 2026
+| Action | Allocated Members for Action | Deadline |
+| :--- | :--- | :--- |
+| Coding Standards | PHP (SH, OH), MySQL (AHR, NR), Dart (MR), Review (SH, OH, AHR, NR, MR) | 19 August 2026 |
+| Documentation Tool | Install documentation tool (OH, NR), Source code comments (SH), HTML documentation (AHR, MR), Review (All) | 19 August 2026 |
+| UI Design | Authentication and User Management UI (OH), Customer UI (AHR), Vehicle (MR), Driver (NR), Admin (SH), Review (All) | 19 August 2026 |
+| Unit Testing | All | 19 August 2026 |
+| Meeting Agenda | SH, AHR, OH | 14 August 2026 |
+| Minutes | NR | 14 August 2026 |
+
